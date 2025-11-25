@@ -1,0 +1,23 @@
+[35m[1mConsolidate compiler generated dependencies of target hello_qt[0m
+[35m[1mConsolidate compiler generated dependencies of target sys_status_display[0m
+[ 50%] Built target hello_qt
+[100%] Built target sys_status_display
+-- Install configuration: ""
+-- Installing: /home/kunmlk/topic_practice_ws/install/status_display/lib/status_display/hello_qt
+-- Installing: /home/kunmlk/topic_practice_ws/install/status_display/lib/status_display/sys_status_display
+-- Set runtime path of "/home/kunmlk/topic_practice_ws/install/status_display/lib/status_display/sys_status_display" to ""
+-- Installing: /home/kunmlk/topic_practice_ws/install/status_display/share/ament_index/resource_index/package_run_dependencies/status_display
+-- Installing: /home/kunmlk/topic_practice_ws/install/status_display/share/ament_index/resource_index/parent_prefix_path/status_display
+-- Installing: /home/kunmlk/topic_practice_ws/install/status_display/share/status_display/environment/ament_prefix_path.sh
+-- Installing: /home/kunmlk/topic_practice_ws/install/status_display/share/status_display/environment/ament_prefix_path.dsv
+-- Installing: /home/kunmlk/topic_practice_ws/install/status_display/share/status_display/environment/path.sh
+-- Installing: /home/kunmlk/topic_practice_ws/install/status_display/share/status_display/environment/path.dsv
+-- Installing: /home/kunmlk/topic_practice_ws/install/status_display/share/status_display/local_setup.bash
+-- Installing: /home/kunmlk/topic_practice_ws/install/status_display/share/status_display/local_setup.sh
+-- Installing: /home/kunmlk/topic_practice_ws/install/status_display/share/status_display/local_setup.zsh
+-- Installing: /home/kunmlk/topic_practice_ws/install/status_display/share/status_display/local_setup.dsv
+-- Installing: /home/kunmlk/topic_practice_ws/install/status_display/share/status_display/package.dsv
+-- Installing: /home/kunmlk/topic_practice_ws/install/status_display/share/ament_index/resource_index/packages/status_display
+-- Installing: /home/kunmlk/topic_practice_ws/install/status_display/share/status_display/cmake/status_displayConfig.cmake
+-- Installing: /home/kunmlk/topic_practice_ws/install/status_display/share/status_display/cmake/status_displayConfig-version.cmake
+-- Installing: /home/kunmlk/topic_practice_ws/install/status_display/share/status_display/package.xml

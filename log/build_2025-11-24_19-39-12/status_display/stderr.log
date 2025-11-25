@@ -1,0 +1,18 @@
+/usr/bin/ld: CMakeFiles/sys_status_display.dir/src/sys_status_display.cpp.o: in function `main':
+sys_status_display.cpp:(.text+0x202): undefined reference to `StatusUpdater::statusUpdated(std::shared_ptr<status_interfaces::msg::SystemStatus_<std::allocator<void> > >)'
+/usr/bin/ld: CMakeFiles/sys_status_display.dir/src/sys_status_display.cpp.o: in function `StatusUpdater::StatusUpdater(QObject*)':
+sys_status_display.cpp:(.text._ZN13StatusUpdaterC2EP7QObject[_ZN13StatusUpdaterC5EP7QObject]+0x2a): undefined reference to `vtable for StatusUpdater'
+/usr/bin/ld: CMakeFiles/sys_status_display.dir/src/sys_status_display.cpp.o: in function `MainWindow::MainWindow(QWidget*)':
+sys_status_display.cpp:(.text._ZN10MainWindowC2EP7QWidget[_ZN10MainWindowC5EP7QWidget]+0x4b): undefined reference to `vtable for MainWindow'
+/usr/bin/ld: sys_status_display.cpp:(.text._ZN10MainWindowC2EP7QWidget[_ZN10MainWindowC5EP7QWidget]+0x5d): undefined reference to `vtable for MainWindow'
+/usr/bin/ld: CMakeFiles/sys_status_display.dir/src/sys_status_display.cpp.o: in function `QMetaObject::Connection QObject::connect<void (StatusUpdater::*)(std::shared_ptr<status_interfaces::msg::SystemStatus_<std::allocator<void> > >), void (MainWindow::*)(std::shared_ptr<status_interfaces::msg::SystemStatus_<std::allocator<void> > >)>(QtPrivate::FunctionPointer<void (StatusUpdater::*)(std::shared_ptr<status_interfaces::msg::SystemStatus_<std::allocator<void> > >)>::Object const*, void (StatusUpdater::*)(std::shared_ptr<status_interfaces::msg::SystemStatus_<std::allocator<void> > >), QtPrivate::FunctionPointer<void (MainWindow::*)(std::shared_ptr<status_interfaces::msg::SystemStatus_<std::allocator<void> > >)>::Object const*, void (MainWindow::*)(std::shared_ptr<status_interfaces::msg::SystemStatus_<std::allocator<void> > >), Qt::ConnectionType)':
+sys_status_display.cpp:(.text._ZN7QObject7connectIM13StatusUpdaterFvSt10shared_ptrIN17status_interfaces3msg13SystemStatus_ISaIvEEEEEM10MainWindowFvS8_EEEN11QMetaObject10ConnectionEPKN9QtPrivate15FunctionPointerIT_E6ObjectESI_PKNSH_IT0_E6ObjectESN_N2Qt14ConnectionTypeE[_ZN7QObject7connectIM13StatusUpdaterFvSt10shared_ptrIN17status_interfaces3msg13SystemStatus_ISaIvEEEEEM10MainWindowFvS8_EEEN11QMetaObject10ConnectionEPKN9QtPrivate15FunctionPointerIT_E6ObjectESI_PKNSH_IT0_E6ObjectESN_N2Qt14ConnectionTypeE]+0x8b): undefined reference to `StatusUpdater::staticMetaObject'
+/usr/bin/ld: CMakeFiles/sys_status_display.dir/src/sys_status_display.cpp.o: in function `StatusUpdater::~StatusUpdater()':
+sys_status_display.cpp:(.text._ZN13StatusUpdaterD2Ev[_ZN13StatusUpdaterD5Ev]+0x13): undefined reference to `vtable for StatusUpdater'
+/usr/bin/ld: CMakeFiles/sys_status_display.dir/src/sys_status_display.cpp.o: in function `MainWindow::~MainWindow()':
+sys_status_display.cpp:(.text._ZN10MainWindowD2Ev[_ZN10MainWindowD5Ev]+0x13): undefined reference to `vtable for MainWindow'
+/usr/bin/ld: sys_status_display.cpp:(.text._ZN10MainWindowD2Ev[_ZN10MainWindowD5Ev]+0x25): undefined reference to `vtable for MainWindow'
+collect2: error: ld returned 1 exit status
+gmake[2]: *** [CMakeFiles/sys_status_display.dir/build.make:162：sys_status_display] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:165：CMakeFiles/sys_status_display.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

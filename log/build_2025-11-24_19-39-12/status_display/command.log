@@ -1,0 +1,1 @@
+Invoking command in '/home/kunmlk/topic_practice_ws/build/status_display': CMAKE_PREFIX_PATH=/home/kunmlk/topic_practice_ws/install/status_interfaces:/home/kunmlk/topic_practice_ws/install/status_publisher:/home/kunmlk/topic_practice_ws/install/status_display:/opt/ros/humble /usr/bin/cmake --build /home/kunmlk/topic_practice_ws/build/status_display -- -j4 -l4

@@ -1,0 +1,6 @@
+[ 25%] [32mBuilding CXX object CMakeFiles/hello_qt.dir/src/hello_qt.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/sys_status_display.dir/src/sys_status_display.cpp.o[0m
+[ 75%] [32m[1mLinking CXX executable hello_qt[0m
+[ 75%] Built target hello_qt
+[100%] [32m[1mLinking CXX executable sys_status_display[0m
+[100%] Built target sys_status_display

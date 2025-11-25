@@ -1,0 +1,7 @@
+[0.014s] Invoking command in '/home/kunmlk/topic_practice_ws/build/status_display': AMENT_PREFIX_PATH=/home/kunmlk/topic_practice_ws/install/status_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kunmlk/topic_practice_ws/install/status_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/kunmlk/topic_practice_ws/install/status_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/kunmlk/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/kunmlk/topic_practice_ws/build/status_display -- -j4 -l4
+[0.058s] [ 25%] [32mBuilding CXX object CMakeFiles/hello_qt.dir/src/hello_qt.cpp.o[0m
+[0.060s] [ 50%] [32mBuilding CXX object CMakeFiles/sys_status_display.dir/src/sys_status_display.cpp.o[0m
+[2.078s] [ 75%] [32m[1mLinking CXX executable hello_qt[0m
+[2.543s] [ 75%] Built target hello_qt
+[16.152s] [100%] [32m[1mLinking CXX executable sys_status_display[0m
+[17.709s] [100%] Built target sys_status_display

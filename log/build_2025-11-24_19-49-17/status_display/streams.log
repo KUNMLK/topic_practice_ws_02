@@ -1,0 +1,30 @@
+[0.027s] Invoking command in '/home/kunmlk/topic_practice_ws/build/status_display': CMAKE_PREFIX_PATH=/home/kunmlk/topic_practice_ws/install/status_interfaces:/home/kunmlk/topic_practice_ws/install/status_publisher:/home/kunmlk/topic_practice_ws/install/status_display:/opt/ros/humble /usr/bin/cmake --build /home/kunmlk/topic_practice_ws/build/status_display -- -j4 -l4
+[0.117s] [ 16%] [34m[1mAutomatic MOC and UIC for target sys_status_display[0m
+[0.117s] [ 50%] Built target hello_qt
+[0.650s] [ 50%] Built target sys_status_display_autogen
+[0.675s] [35m[1mConsolidate compiler generated dependencies of target sys_status_display[0m
+[0.702s] [ 66%] [32mBuilding CXX object CMakeFiles/sys_status_display.dir/src/sys_status_display.cpp.o[0m
+[17.373s] [ 83%] [32m[1mLinking CXX executable sys_status_display[0m
+[19.443s] [100%] Built target sys_status_display
+[19.468s] Invoked command in '/home/kunmlk/topic_practice_ws/build/status_display' returned '0': CMAKE_PREFIX_PATH=/home/kunmlk/topic_practice_ws/install/status_interfaces:/home/kunmlk/topic_practice_ws/install/status_publisher:/home/kunmlk/topic_practice_ws/install/status_display:/opt/ros/humble /usr/bin/cmake --build /home/kunmlk/topic_practice_ws/build/status_display -- -j4 -l4
+[19.470s] Invoking command in '/home/kunmlk/topic_practice_ws/build/status_display': CMAKE_PREFIX_PATH=/home/kunmlk/topic_practice_ws/install/status_interfaces:/home/kunmlk/topic_practice_ws/install/status_publisher:/home/kunmlk/topic_practice_ws/install/status_display:/opt/ros/humble /usr/bin/cmake --install /home/kunmlk/topic_practice_ws/build/status_display
+[19.485s] -- Install configuration: ""
+[19.486s] -- Up-to-date: /home/kunmlk/topic_practice_ws/install/status_display/lib/status_display/hello_qt
+[19.486s] -- Installing: /home/kunmlk/topic_practice_ws/install/status_display/lib/status_display/sys_status_display
+[19.493s] -- Set runtime path of "/home/kunmlk/topic_practice_ws/install/status_display/lib/status_display/sys_status_display" to ""
+[19.494s] -- Up-to-date: /home/kunmlk/topic_practice_ws/install/status_display/share/ament_index/resource_index/package_run_dependencies/status_display
+[19.494s] -- Up-to-date: /home/kunmlk/topic_practice_ws/install/status_display/share/ament_index/resource_index/parent_prefix_path/status_display
+[19.494s] -- Up-to-date: /home/kunmlk/topic_practice_ws/install/status_display/share/status_display/environment/ament_prefix_path.sh
+[19.494s] -- Up-to-date: /home/kunmlk/topic_practice_ws/install/status_display/share/status_display/environment/ament_prefix_path.dsv
+[19.494s] -- Up-to-date: /home/kunmlk/topic_practice_ws/install/status_display/share/status_display/environment/path.sh
+[19.494s] -- Up-to-date: /home/kunmlk/topic_practice_ws/install/status_display/share/status_display/environment/path.dsv
+[19.495s] -- Up-to-date: /home/kunmlk/topic_practice_ws/install/status_display/share/status_display/local_setup.bash
+[19.495s] -- Up-to-date: /home/kunmlk/topic_practice_ws/install/status_display/share/status_display/local_setup.sh
+[19.495s] -- Up-to-date: /home/kunmlk/topic_practice_ws/install/status_display/share/status_display/local_setup.zsh
+[19.495s] -- Up-to-date: /home/kunmlk/topic_practice_ws/install/status_display/share/status_display/local_setup.dsv
+[19.496s] -- Installing: /home/kunmlk/topic_practice_ws/install/status_display/share/status_display/package.dsv
+[19.496s] -- Up-to-date: /home/kunmlk/topic_practice_ws/install/status_display/share/ament_index/resource_index/packages/status_display
+[19.496s] -- Up-to-date: /home/kunmlk/topic_practice_ws/install/status_display/share/status_display/cmake/status_displayConfig.cmake
+[19.496s] -- Up-to-date: /home/kunmlk/topic_practice_ws/install/status_display/share/status_display/cmake/status_displayConfig-version.cmake
+[19.496s] -- Up-to-date: /home/kunmlk/topic_practice_ws/install/status_display/share/status_display/package.xml
+[19.499s] Invoked command in '/home/kunmlk/topic_practice_ws/build/status_display' returned '0': CMAKE_PREFIX_PATH=/home/kunmlk/topic_practice_ws/install/status_interfaces:/home/kunmlk/topic_practice_ws/install/status_publisher:/home/kunmlk/topic_practice_ws/install/status_display:/opt/ros/humble /usr/bin/cmake --install /home/kunmlk/topic_practice_ws/build/status_display

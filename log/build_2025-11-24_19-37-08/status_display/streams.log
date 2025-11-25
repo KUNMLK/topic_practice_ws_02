@@ -1,0 +1,12 @@
+[0.028s] Invoking command in '/home/kunmlk/topic_practice_ws/build/status_display': CMAKE_PREFIX_PATH=/home/kunmlk/topic_practice_ws/install/status_interfaces:/home/kunmlk/topic_practice_ws/install/status_publisher:/home/kunmlk/topic_practice_ws/install/status_display:/opt/ros/humble /usr/bin/cmake --build /home/kunmlk/topic_practice_ws/build/status_display -- -j4 -l4
+[0.143s] [35m[1mConsolidate compiler generated dependencies of target sys_status_display[0m
+[0.168s] [ 50%] Built target hello_qt
+[0.181s] [ 75%] [32mBuilding CXX object CMakeFiles/sys_status_display.dir/src/sys_status_display.cpp.o[0m
+[0.756s] [01m[K/home/kunmlk/topic_practice_ws/src/status_display/src/sys_status_display.cpp:237:10:[m[K [01;31m[Kfatal error: [m[Ksys_status_display.moc: 没有那个文件或目录
+[0.756s]   237 | #include [01;31m[K"sys_status_display.moc"[m[K
+[0.756s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[0.756s] compilation terminated.
+[0.759s] gmake[2]: *** [CMakeFiles/sys_status_display.dir/build.make:76：CMakeFiles/sys_status_display.dir/src/sys_status_display.cpp.o] 错误 1
+[0.759s] gmake[1]: *** [CMakeFiles/Makefile2:165：CMakeFiles/sys_status_display.dir/all] 错误 2
+[0.760s] gmake: *** [Makefile:146：all] 错误 2
+[0.761s] Invoked command in '/home/kunmlk/topic_practice_ws/build/status_display' returned '2': CMAKE_PREFIX_PATH=/home/kunmlk/topic_practice_ws/install/status_interfaces:/home/kunmlk/topic_practice_ws/install/status_publisher:/home/kunmlk/topic_practice_ws/install/status_display:/opt/ros/humble /usr/bin/cmake --build /home/kunmlk/topic_practice_ws/build/status_display -- -j4 -l4

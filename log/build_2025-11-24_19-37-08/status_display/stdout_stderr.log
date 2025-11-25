@@ -1,0 +1,10 @@
+[35m[1mConsolidate compiler generated dependencies of target sys_status_display[0m
+[ 50%] Built target hello_qt
+[ 75%] [32mBuilding CXX object CMakeFiles/sys_status_display.dir/src/sys_status_display.cpp.o[0m
+[01m[K/home/kunmlk/topic_practice_ws/src/status_display/src/sys_status_display.cpp:237:10:[m[K [01;31m[Kfatal error: [m[Ksys_status_display.moc: 没有那个文件或目录
+  237 | #include [01;31m[K"sys_status_display.moc"[m[K
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+compilation terminated.
+gmake[2]: *** [CMakeFiles/sys_status_display.dir/build.make:76：CMakeFiles/sys_status_display.dir/src/sys_status_display.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:165：CMakeFiles/sys_status_display.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

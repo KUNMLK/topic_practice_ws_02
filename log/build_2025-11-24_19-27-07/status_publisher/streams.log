@@ -1,0 +1,23 @@
+[0.015s] Invoking command in '/home/kunmlk/topic_practice_ws/build/status_publisher': CMAKE_PREFIX_PATH=/home/kunmlk/topic_practice_ws/install/status_interfaces:/home/kunmlk/topic_practice_ws/install/status_publisher:/home/kunmlk/topic_practice_ws/install/status_display:/opt/ros/humble /usr/bin/cmake --build /home/kunmlk/topic_practice_ws/build/status_publisher -- -j4 -l4
+[0.099s] [35m[1mConsolidate compiler generated dependencies of target sys_status_publisher_node[0m
+[0.125s] [100%] Built target sys_status_publisher_node
+[0.146s] Invoked command in '/home/kunmlk/topic_practice_ws/build/status_publisher' returned '0': CMAKE_PREFIX_PATH=/home/kunmlk/topic_practice_ws/install/status_interfaces:/home/kunmlk/topic_practice_ws/install/status_publisher:/home/kunmlk/topic_practice_ws/install/status_display:/opt/ros/humble /usr/bin/cmake --build /home/kunmlk/topic_practice_ws/build/status_publisher -- -j4 -l4
+[0.149s] Invoking command in '/home/kunmlk/topic_practice_ws/build/status_publisher': CMAKE_PREFIX_PATH=/home/kunmlk/topic_practice_ws/install/status_interfaces:/home/kunmlk/topic_practice_ws/install/status_publisher:/home/kunmlk/topic_practice_ws/install/status_display:/opt/ros/humble /usr/bin/cmake --install /home/kunmlk/topic_practice_ws/build/status_publisher
+[0.161s] -- Install configuration: ""
+[0.162s] -- Up-to-date: /home/kunmlk/topic_practice_ws/install/status_publisher/lib/status_publisher/sys_status_publisher_node
+[0.162s] -- Up-to-date: /home/kunmlk/topic_practice_ws/install/status_publisher/share/ament_index/resource_index/package_run_dependencies/status_publisher
+[0.162s] -- Up-to-date: /home/kunmlk/topic_practice_ws/install/status_publisher/share/ament_index/resource_index/parent_prefix_path/status_publisher
+[0.162s] -- Up-to-date: /home/kunmlk/topic_practice_ws/install/status_publisher/share/status_publisher/environment/ament_prefix_path.sh
+[0.162s] -- Up-to-date: /home/kunmlk/topic_practice_ws/install/status_publisher/share/status_publisher/environment/ament_prefix_path.dsv
+[0.163s] -- Up-to-date: /home/kunmlk/topic_practice_ws/install/status_publisher/share/status_publisher/environment/path.sh
+[0.163s] -- Up-to-date: /home/kunmlk/topic_practice_ws/install/status_publisher/share/status_publisher/environment/path.dsv
+[0.163s] -- Up-to-date: /home/kunmlk/topic_practice_ws/install/status_publisher/share/status_publisher/local_setup.bash
+[0.163s] -- Up-to-date: /home/kunmlk/topic_practice_ws/install/status_publisher/share/status_publisher/local_setup.sh
+[0.163s] -- Up-to-date: /home/kunmlk/topic_practice_ws/install/status_publisher/share/status_publisher/local_setup.zsh
+[0.163s] -- Up-to-date: /home/kunmlk/topic_practice_ws/install/status_publisher/share/status_publisher/local_setup.dsv
+[0.163s] -- Installing: /home/kunmlk/topic_practice_ws/install/status_publisher/share/status_publisher/package.dsv
+[0.163s] -- Up-to-date: /home/kunmlk/topic_practice_ws/install/status_publisher/share/ament_index/resource_index/packages/status_publisher
+[0.163s] -- Up-to-date: /home/kunmlk/topic_practice_ws/install/status_publisher/share/status_publisher/cmake/status_publisherConfig.cmake
+[0.163s] -- Up-to-date: /home/kunmlk/topic_practice_ws/install/status_publisher/share/status_publisher/cmake/status_publisherConfig-version.cmake
+[0.163s] -- Up-to-date: /home/kunmlk/topic_practice_ws/install/status_publisher/share/status_publisher/package.xml
+[0.166s] Invoked command in '/home/kunmlk/topic_practice_ws/build/status_publisher' returned '0': CMAKE_PREFIX_PATH=/home/kunmlk/topic_practice_ws/install/status_interfaces:/home/kunmlk/topic_practice_ws/install/status_publisher:/home/kunmlk/topic_practice_ws/install/status_display:/opt/ros/humble /usr/bin/cmake --install /home/kunmlk/topic_practice_ws/build/status_publisher

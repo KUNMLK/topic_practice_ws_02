@@ -1,0 +1,27 @@
+[0.013s] Invoking command in '/home/kunmlk/topic_practice_ws/build/status_display': CMAKE_PREFIX_PATH=/home/kunmlk/topic_practice_ws/install/status_interfaces:/home/kunmlk/topic_practice_ws/install/status_publisher:/home/kunmlk/topic_practice_ws/install/status_display:/opt/ros/humble /usr/bin/cmake --build /home/kunmlk/topic_practice_ws/build/status_display -- -j4 -l4
+[0.121s] [ 50%] Built target hello_qt
+[0.130s] [ 75%] [32mBuilding CXX object CMakeFiles/sys_status_display.dir/src/sys_status_display.cpp.o[0m
+[16.658s] [100%] [32m[1mLinking CXX executable sys_status_display[0m
+[18.654s] [100%] Built target sys_status_display
+[18.669s] Invoked command in '/home/kunmlk/topic_practice_ws/build/status_display' returned '0': CMAKE_PREFIX_PATH=/home/kunmlk/topic_practice_ws/install/status_interfaces:/home/kunmlk/topic_practice_ws/install/status_publisher:/home/kunmlk/topic_practice_ws/install/status_display:/opt/ros/humble /usr/bin/cmake --build /home/kunmlk/topic_practice_ws/build/status_display -- -j4 -l4
+[18.671s] Invoking command in '/home/kunmlk/topic_practice_ws/build/status_display': CMAKE_PREFIX_PATH=/home/kunmlk/topic_practice_ws/install/status_interfaces:/home/kunmlk/topic_practice_ws/install/status_publisher:/home/kunmlk/topic_practice_ws/install/status_display:/opt/ros/humble /usr/bin/cmake --install /home/kunmlk/topic_practice_ws/build/status_display
+[18.679s] -- Install configuration: ""
+[18.679s] -- Up-to-date: /home/kunmlk/topic_practice_ws/install/status_display/lib/status_display/hello_qt
+[18.679s] -- Installing: /home/kunmlk/topic_practice_ws/install/status_display/lib/status_display/sys_status_display
+[18.682s] -- Set runtime path of "/home/kunmlk/topic_practice_ws/install/status_display/lib/status_display/sys_status_display" to ""
+[18.682s] -- Up-to-date: /home/kunmlk/topic_practice_ws/install/status_display/share/ament_index/resource_index/package_run_dependencies/status_display
+[18.682s] -- Up-to-date: /home/kunmlk/topic_practice_ws/install/status_display/share/ament_index/resource_index/parent_prefix_path/status_display
+[18.682s] -- Up-to-date: /home/kunmlk/topic_practice_ws/install/status_display/share/status_display/environment/ament_prefix_path.sh
+[18.682s] -- Up-to-date: /home/kunmlk/topic_practice_ws/install/status_display/share/status_display/environment/ament_prefix_path.dsv
+[18.682s] -- Up-to-date: /home/kunmlk/topic_practice_ws/install/status_display/share/status_display/environment/path.sh
+[18.682s] -- Up-to-date: /home/kunmlk/topic_practice_ws/install/status_display/share/status_display/environment/path.dsv
+[18.682s] -- Up-to-date: /home/kunmlk/topic_practice_ws/install/status_display/share/status_display/local_setup.bash
+[18.682s] -- Up-to-date: /home/kunmlk/topic_practice_ws/install/status_display/share/status_display/local_setup.sh
+[18.682s] -- Up-to-date: /home/kunmlk/topic_practice_ws/install/status_display/share/status_display/local_setup.zsh
+[18.682s] -- Up-to-date: /home/kunmlk/topic_practice_ws/install/status_display/share/status_display/local_setup.dsv
+[18.682s] -- Installing: /home/kunmlk/topic_practice_ws/install/status_display/share/status_display/package.dsv
+[18.682s] -- Up-to-date: /home/kunmlk/topic_practice_ws/install/status_display/share/ament_index/resource_index/packages/status_display
+[18.682s] -- Up-to-date: /home/kunmlk/topic_practice_ws/install/status_display/share/status_display/cmake/status_displayConfig.cmake
+[18.682s] -- Up-to-date: /home/kunmlk/topic_practice_ws/install/status_display/share/status_display/cmake/status_displayConfig-version.cmake
+[18.682s] -- Up-to-date: /home/kunmlk/topic_practice_ws/install/status_display/share/status_display/package.xml
+[18.684s] Invoked command in '/home/kunmlk/topic_practice_ws/build/status_display' returned '0': CMAKE_PREFIX_PATH=/home/kunmlk/topic_practice_ws/install/status_interfaces:/home/kunmlk/topic_practice_ws/install/status_publisher:/home/kunmlk/topic_practice_ws/install/status_display:/opt/ros/humble /usr/bin/cmake --install /home/kunmlk/topic_practice_ws/build/status_display
